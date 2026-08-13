@@ -27,7 +27,9 @@ with industry and year fixed effects and **clustered standard errors** by indust
 
 ## Findings
 
-![Dynamic DID](figures/parallel_trends.png)
+![Parallel trends](figures/parallel_trends.png)
+
+![Dynamic DID vs minimum wage](figures/dynamic_did_vs_minwage.png)
 
 - **Parallel trends hold**: pre-2014 interaction coefficients are statistically indistinguishable from zero, even across minimum-wage hikes — ruling out the main confounder.
 - **2018 tax cut: wages rebound +5.8%** (significant at 10%) in high pass-through industries relative to controls.
